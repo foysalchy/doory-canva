@@ -28,4 +28,3 @@ frontend/test-results/
 .idea/
 .DS_Store
 *.log
-config.bat
